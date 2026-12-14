@@ -123,5 +123,16 @@ orgs.newOrg('technology.dataspace-hub', 'eclipse-dataspace-hub') {
         },
       ],
     },
+    orgs.newRepo('data-plane-skill') {
+      allow_forking: true,
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      delete_branch_on_merge: false,
+      dependabot_alerts_enabled: true,
+      description: "Skill for developing data plane applications according to the Data Plane Signaling specification",
+      has_discussions: true,
+      secret_scanning: "enabled",
+      secret_scanning_push_protection: "enabled",
+    },
   ],
 }
